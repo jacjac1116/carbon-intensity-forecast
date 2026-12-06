@@ -67,6 +67,9 @@ outputs/reports/*
 outputs/plots/*
 outputs/predictions/*
 
+# Airflow
+airflow/config/airflow.cfg
+
 # Notebooks
 .ipynb_checkpoints/
 *.ipynb
